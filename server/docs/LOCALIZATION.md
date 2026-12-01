@@ -1,6 +1,6 @@
-# 🌍 Fishoria API: Localization System (i18n)
+# 🌍 No Bite Lake API: Localization System (i18n)
 
-The Fishoria project supports multilingual content at the database and business logic levels. The primary languages are `uk` (Ukrainian) and `en` (English).
+The No Bite Lake project supports multilingual content at the database and business logic levels. The primary languages are `uk` (Ukrainian) and `en` (English).
 
 ## 🚀 How It Works
 

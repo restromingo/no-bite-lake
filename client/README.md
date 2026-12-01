@@ -1,4 +1,4 @@
-# Fishoria – Client
+# No Bite Lake – Client
 
 **The frontend application for the interactive web-based fishing simulator.** Built with React 19 and PixiJS 8 for a smooth and engaging fishing experience directly in your browser.
 
@@ -6,7 +6,7 @@
 
 ## About the Client
 
-This repository contains the client-side code for Fishoria. It combines a custom WebGL game engine (built on PixiJS) with a modern React UI to deliver high-fidelity fishing gameplay. The architecture separates the game engine (rendering, physics, fish behavior) from the application layer (state, routing, API), enabling both to evolve independently.
+This repository contains the client-side code for No Bite Lake. It combines a custom WebGL game engine (built on PixiJS) with a modern React UI to deliver high-fidelity fishing gameplay. The architecture separates the game engine (rendering, physics, fish behavior) from the application layer (state, routing, API), enabling both to evolve independently.
 
 ---
 

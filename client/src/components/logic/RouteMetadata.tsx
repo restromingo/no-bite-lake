@@ -93,7 +93,7 @@ export const RouteMetadata = () => {
         }
       | undefined;
 
-    const currentUrl = `https://www.fishoria.online${window.location.pathname}`;
+    const currentUrl = `${window.location.origin}${window.location.pathname}`;
 
     if (handle) {
       const pageTitle =

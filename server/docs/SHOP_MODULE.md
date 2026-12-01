@@ -1,4 +1,4 @@
-# 🛒 Fishoria API: Shop Module
+# 🛒 No Bite Lake API: Shop Module
 
 The Shop module manages the in-game economy, allowing players to purchase gear and sell their caught fish.
 

@@ -1,4 +1,4 @@
-# 📰 Fishoria API: News Module
+# 📰 No Bite Lake API: News Module
 
 The News module is designed for managing game announcements, news, and updates.
 

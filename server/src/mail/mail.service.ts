@@ -15,7 +15,7 @@ import { getUnbanTemplate } from './templates/unban.template';
 export class MailService {
   private transporter: Transporter;
   private readonly logger = new Logger(MailService.name);
-  private readonly projectName = 'Fishoria';
+  private readonly projectName = 'No Bite Lake';
 
   private isUkrainian(lang?: string) {
     return lang === 'uk' || lang === 'ua';

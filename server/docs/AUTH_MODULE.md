@@ -1,4 +1,4 @@
-# 🔐 Fishoria API: Auth Module
+# 🔐 No Bite Lake API: Auth Module
 
 The Auth module implements a hybrid authentication system designed to work with both web clients and mobile applications.
 

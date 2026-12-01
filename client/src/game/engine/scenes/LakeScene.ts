@@ -31,6 +31,7 @@ import { DragonflyEffect } from '../effects/DragonflyEffect';
 import { InputHandler } from '../input/InputHandler';
 import { validateCast } from '@/game/domain/mechanics/CastingSystem';
 import { detectSectorBite } from '@/game/domain/mechanics/SectorBiteDetection';
+import { rollLuckyGame } from '@/game/domain/mechanics/BiteLottery';
 import { LureFollower } from '@/game/domain/mechanics/LureFollower';
 import { updateSpinningLure } from '@/game/domain/mechanics/SpinningLureSystem';
 import { updateReelingPhase } from '@/game/domain/mechanics/ReelingSession';
@@ -162,6 +163,8 @@ export class LakeScene implements IScene {
 
   private resetDelayTimer: ReturnType<typeof setTimeout> | null = null;
   private biteUpdateTimer = 0;
+  /** No-bite mode: rolled once per game; fish bite only in a lucky game. */
+  private readonly isLuckyGame = rollLuckyGame();
   private heavyFishGuard = false;
   private guardReleased = true;
   private lastBiteTimestamp = 0;
@@ -1197,7 +1200,8 @@ export class LakeScene implements IScene {
 
     let biter: Fish | null = null;
 
-    if (this.biteUpdateTimer >= updateInterval) {
+    // No-bite mode: outside a lucky game fish never nibble, follow or bite.
+    if (this.isLuckyGame && this.biteUpdateTimer >= updateInterval) {
       const elapsedSec = this.biteUpdateTimer;
       this.biteUpdateTimer = 0;
       const biteResult = detectSectorBite({

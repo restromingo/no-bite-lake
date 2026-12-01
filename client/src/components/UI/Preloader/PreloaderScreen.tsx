@@ -126,9 +126,11 @@ export function PreloaderScreen({
     <div className={styles.screen}>
       <div className={styles.container}>
         <div className={styles.header}>
-          <h1 className={styles.title}>Fishoria</h1>
+          <h1 className={styles.title}>No Bite Lake</h1>
           <p className={styles.tagline}>a fishing simulator</p>
-          <p className={styles.subtitle}>by Atmosphoria Software</p>
+          <p className={styles.subtitle}>
+            unofficial fork · not affiliated with Atmosphoria Software
+          </p>
         </div>
 
         <div className={styles.loaderContainer}>

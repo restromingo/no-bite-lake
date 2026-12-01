@@ -149,7 +149,7 @@ export const AdminDashboardScript = () => {
         <h2 style="margin-bottom: 2rem; color: var(--accent);">Moderator Login</h2>
         <div class="input-group">
           <label>Email</label>
-          <input type="email" id="login-email" placeholder="admin@fishoria.com" oninput="clearError('login-email')" onkeypress="if(event.key === 'Enter') submitLogin()">
+          <input type="email" id="login-email" placeholder="admin@example.com" oninput="clearError('login-email')" onkeypress="if(event.key === 'Enter') submitLogin()">
           <div id="login-email-error" class="error-msg"></div>
         </div>
         <div class="input-group">

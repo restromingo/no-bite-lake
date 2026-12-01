@@ -9,7 +9,6 @@ import { LandingLayout } from '@/layouts/LandingLayout';
 import { Masonry } from '@/components/landing/Masonry';
 import { BrandingHeader } from '@/components/landing/BrandingHeader';
 import { BottomInfo } from '@/components/landing/BottomInfo';
-import { CompanyBranding } from '@/components/landing/CompanyBranding';
 import { AuthBox } from '@/components/landing/AuthBox';
 import { ScrollHint } from '@/components/landing/ScrollHint';
 import { TapHint } from '@/components/landing/TapHint';
@@ -93,7 +92,6 @@ export const Landing = () => {
               top={isSmallScreen ? '25%' : '50%'}
             />
           </div>
-          <CompanyBranding />
         </div>
       </section>
 

@@ -1,6 +1,6 @@
-# Fishoria – API Server
+# No Bite Lake – API Server
 
-**The robust backend engine powering the Fishoria interactive fishing simulator.** Built with NestJS 11 and Prisma 7 for high performance, scalability, and type-safe database interactions.
+**The robust backend engine powering the No Bite Lake interactive fishing simulator.** Built with NestJS 11 and Prisma 7 for high performance, scalability, and type-safe database interactions.
 
 ---
 
@@ -10,7 +10,7 @@
 
 ## About the API
 
-This repository contains the server-side code for Fishoria. It manages game state, player progression, authentication, and provides a secure RESTful API for the frontend client. The architecture is designed to be modular and scalable, ensuring a smooth experience even as the player base grows.
+This repository contains the server-side code for No Bite Lake. It manages game state, player progression, authentication, and provides a secure RESTful API for the frontend client. The architecture is designed to be modular and scalable, ensuring a smooth experience even as the player base grows.
 
 The server also features a built-in **Admin Dashboard** at the root URL with real-time player statistics and an integrated Internal Wiki that renders documentation from the `docs/` directory.
 

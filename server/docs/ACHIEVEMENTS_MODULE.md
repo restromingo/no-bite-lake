@@ -1,4 +1,4 @@
-# 🏆 Fishoria API: Achievements Module
+# 🏆 No Bite Lake API: Achievements Module
 
 The Achievements module provides a system of in-game achievements that are automatically awarded to players for specific actions or reaching certain goals.
 

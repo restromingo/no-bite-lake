@@ -3,8 +3,8 @@ import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 
 export function setupSwagger(app: INestApplication) {
   const config = new DocumentBuilder()
-    .setTitle('Fishoria API')
-    .setDescription('The Fishoria Game API documentation')
+    .setTitle('No Bite Lake API')
+    .setDescription('The No Bite Lake Game API documentation')
     .setVersion('0.6.0')
     .addCookieAuth(
       'Authentication',

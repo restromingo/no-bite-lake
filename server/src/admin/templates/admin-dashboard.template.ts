@@ -13,7 +13,7 @@ export const getAdminDashboardTemplate = (
     <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Fishoria Admin Panel</title>
+      <title>No Bite Lake Admin Panel</title>
       <link rel="preconnect" href="https://fonts.googleapis.com">
       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
@@ -326,7 +326,7 @@ export const getAdminDashboardTemplate = (
     </head>
     <body>
       <header>
-        <div class="logo"><span>FISHORIA</span> API</div>
+        <div class="logo"><span>NO BITE LAKE</span> API</div>
         <div class="status-badge">
           <div class="status-dot"></div>
           SERVER OPERATIONAL
@@ -377,7 +377,7 @@ export const getAdminDashboardTemplate = (
       </div>
 
       <footer>
-        <div>v${stats.version} &bull; Developed by <b class="highlight">Atmosphoria Software</b></div>
+        <div>v${stats.version} &bull; <b class="highlight">No Bite Lake</b> – unofficial fork, not affiliated with Atmosphoria Software</div>
         <div>
           <a href="mailto:atmosphoria.software@gmail.com" class="footer-link">Support Inbox</a>
         </div>

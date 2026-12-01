@@ -36,7 +36,7 @@ export const router = createBrowserRouter([
         lazy: Pages.ResetPasswordPage,
         handle: {
           title: (t: TFunction) =>
-            `Fishoria | ${t('landing.resetPassword.title')}`,
+            `No Bite Lake | ${t('landing.resetPassword.title')}`,
           description: (t: TFunction) => t('meta.resetPassword'),
           noindex: true,
         },
@@ -45,7 +45,7 @@ export const router = createBrowserRouter([
         path: '/privacy',
         lazy: Pages.PrivacyPage,
         handle: {
-          title: (t: TFunction) => `Fishoria | ${t('privacy.title')}`,
+          title: (t: TFunction) => `No Bite Lake | ${t('privacy.title')}`,
           description: (t: TFunction) => t('meta.privacy'),
           noindex: true,
         },
@@ -54,7 +54,7 @@ export const router = createBrowserRouter([
         path: '/terms',
         lazy: Pages.TermsPage,
         handle: {
-          title: (t: TFunction) => `Fishoria | ${t('terms.title')}`,
+          title: (t: TFunction) => `No Bite Lake | ${t('terms.title')}`,
           description: (t: TFunction) => t('meta.terms'),
           noindex: true,
         },
@@ -67,7 +67,7 @@ export const router = createBrowserRouter([
             index: true,
             lazy: Pages.GamePage,
             handle: {
-              title: 'Fishoria',
+              title: 'No Bite Lake',
               description: (t: TFunction) => t('meta.home'),
             },
           },
@@ -78,7 +78,7 @@ export const router = createBrowserRouter([
                 path: 'marketplace',
                 lazy: Pages.ShopPage,
                 handle: {
-                  title: (t: TFunction) => `Fishoria | ${t('shop.title')}`,
+                  title: (t: TFunction) => `No Bite Lake | ${t('shop.title')}`,
                   description: (t: TFunction) => t('meta.shop'),
                 },
               },
@@ -86,7 +86,7 @@ export const router = createBrowserRouter([
                 path: 'keepnet',
                 lazy: Pages.InventoryPage,
                 handle: {
-                  title: (t: TFunction) => `Fishoria | ${t('inventory.title')}`,
+                  title: (t: TFunction) => `No Bite Lake | ${t('inventory.title')}`,
                   description: (t: TFunction) => t('meta.inventory'),
                 },
               },
@@ -94,7 +94,7 @@ export const router = createBrowserRouter([
                 path: 'equipment',
                 lazy: Pages.GearPage,
                 handle: {
-                  title: (t: TFunction) => `Fishoria | ${t('gear.title')}`,
+                  title: (t: TFunction) => `No Bite Lake | ${t('gear.title')}`,
                   description: (t: TFunction) => t('meta.gear'),
                 },
               },
@@ -103,7 +103,7 @@ export const router = createBrowserRouter([
                 lazy: Pages.StatsPage,
                 handle: {
                   title: (t: TFunction) =>
-                    `Fishoria | ${t('statistics.title')}`,
+                    `No Bite Lake | ${t('statistics.title')}`,
                   description: (t: TFunction) => t('meta.statistics'),
                 },
               },
@@ -111,7 +111,7 @@ export const router = createBrowserRouter([
                 path: 'settings',
                 lazy: Pages.SettingsPage,
                 handle: {
-                  title: (t: TFunction) => `Fishoria | ${t('settings.title')}`,
+                  title: (t: TFunction) => `No Bite Lake | ${t('settings.title')}`,
                   description: (t: TFunction) => t('meta.settings'),
                 },
               },
@@ -119,7 +119,7 @@ export const router = createBrowserRouter([
                 path: 'guide',
                 lazy: Pages.GuidePage,
                 handle: {
-                  title: (t: TFunction) => `Fishoria | ${t('guide.title')}`,
+                  title: (t: TFunction) => `No Bite Lake | ${t('guide.title')}`,
                   description: (t: TFunction) => t('meta.guide'),
                 },
               },
@@ -127,7 +127,7 @@ export const router = createBrowserRouter([
                 path: 'quests',
                 lazy: Pages.QuestsPage,
                 handle: {
-                  title: (t: TFunction) => `Fishoria | ${t('quests.title')}`,
+                  title: (t: TFunction) => `No Bite Lake | ${t('quests.title')}`,
                   description: (t: TFunction) => t('meta.quests'),
                 },
               },
@@ -135,7 +135,7 @@ export const router = createBrowserRouter([
                 path: 'help',
                 lazy: Pages.HelpPage,
                 handle: {
-                  title: (t: TFunction) => `Fishoria | ${t('help.title')}`,
+                  title: (t: TFunction) => `No Bite Lake | ${t('help.title')}`,
                   description: (t: TFunction) => t('meta.help'),
                 },
               },
@@ -143,7 +143,7 @@ export const router = createBrowserRouter([
                 path: 'news',
                 lazy: Pages.NewsPage,
                 handle: {
-                  title: (t: TFunction) => `Fishoria | ${t('news.title')}`,
+                  title: (t: TFunction) => `No Bite Lake | ${t('news.title')}`,
                   description: (t: TFunction) => t('meta.news'),
                 },
               },
@@ -152,7 +152,7 @@ export const router = createBrowserRouter([
                 lazy: Pages.AchievementsPage,
                 handle: {
                   title: (t: TFunction) =>
-                    `Fishoria | ${t('achievements.title')}`,
+                    `No Bite Lake | ${t('achievements.title')}`,
                   description: (t: TFunction) => t('meta.achievements'),
                 },
               },

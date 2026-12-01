@@ -37,7 +37,7 @@ Pack your gear and get ready to conquer the new waters!
 * **Покращення інтерфейсу**: Суттєво доопрацьовано HUD та меню. Насолоджуйтесь плавнішою навігацією, миттєвим відображенням глибини та інтерактивною фізикою проводки спінінга.
 * **Виправлення багів**: Усунено критичні помилки з фізикою вудлищ/котушок, прибрано затримку перед першим підтягуванням приманки та оптимізовано відображення інтерфейсу.
 
-Збирайте снасті та вирушайте підкорювати нові вершини у Fishoria!
+Збирайте снасті та вирушайте підкорювати нові вершини у No Bite Lake!
         `,
       },
       imageUrl:
@@ -58,7 +58,7 @@ Pack your gear and get ready to conquer the new waters!
 * **Perspective Scaling**: Improved visual realism – the bobber now correctly scales based on your cast distance, creating a true sense of depth.
 * **Performance & Bugs**: Multiple under-the-hood optimizations and critical bug fixes for a more stable experience.
 
-Tight lines and enjoy the new social of Fishoria!
+Tight lines and enjoy the new social of No Bite Lake!
         `,
         uk: `
 ### Світ став онлайн!
@@ -68,7 +68,7 @@ Tight lines and enjoy the new social of Fishoria!
 * **Ефект перспективи**: Покращено візуальний реалізм — поплавець тепер динамічно змінює розмір залежно від дальності закиду, створюючи справжнє відчуття глибини.
 * **Стабільність**: Проведено велику роботу над виправленням помилок та загальною оптимізацією продуктивності клієнта.
 
-Гарного кльову та насолоджуйтесь новою ерою у Fishoria!
+Гарного кльову та насолоджуйтесь новою ерою у No Bite Lake!
         `,
       },
       imageUrl:

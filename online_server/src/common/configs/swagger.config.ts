@@ -3,8 +3,8 @@ import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 
 export function setupSwagger(app: INestApplication) {
   const config = new DocumentBuilder()
-    .setTitle('Fishoria Online Server API')
-    .setDescription('The Fishoria Online/Socket Server API documentation')
+    .setTitle('No Bite Lake Online Server API')
+    .setDescription('The No Bite Lake Online/Socket Server API documentation')
     .setVersion('0.1.0')
     .addBearerAuth()
     .build();

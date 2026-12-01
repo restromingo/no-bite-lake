@@ -1,9 +1,9 @@
 {
-  "name": "fishoria-client",
+  "name": "no-bite-lake-client",
   "private": true,
   "version": "0.6.0",
   "type": "module",
-  "author": "Atmosphoria Software",
+  "author": "No Bite Lake contributors",
   "scripts": {
     "dev": "vite",
     "build": "npm run lint && tsc -b && vite build",

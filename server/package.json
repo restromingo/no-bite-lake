@@ -1,7 +1,7 @@
 {
-  "name": "fishoria-api",
+  "name": "no-bite-lake-api",
   "version": "0.6.0",
-  "author": "Atmosphoria Software",
+  "author": "No Bite Lake contributors",
   "private": true,
   "scripts": {
     "build": "npm run lint && tsc -b && nest build",

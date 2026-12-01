@@ -1,6 +1,6 @@
-# Fishoria Online Server (Socket.IO)
+# No Bite Lake Online Server (Socket.IO)
 
-Real-time WebSocket server for **Fishoria**. Handles live chat, game events, and server status tracking with cross-service synchronization.
+Real-time WebSocket server for **No Bite Lake**. Handles live chat, game events, and server status tracking with cross-service synchronization.
 
 ---
 

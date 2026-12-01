@@ -1,8 +1,8 @@
 {
-  "name": "fishoria",
+  "name": "no-bite-lake",
   "private": true,
   "version": "0.4.3",
-  "author": "Atmosphoria Software",
+  "author": "No Bite Lake contributors",
   "scripts": {
     "translations:check": "node scripts/check_translations.cjs",
     "prepare": "husky",

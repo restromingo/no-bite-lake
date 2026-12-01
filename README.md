@@ -1,21 +1,43 @@
-# Fishoria – A Fishing Simulator in Your Browser
+# No Bite Lake – the fishing simulator where fish (almost) never bite
 
-**Fishoria** is not just another browser game. It is a highly interactive, state-of-the-art web-based fishing simulator, blending mesmerizing WebGL graphics with uncompromised gameplay realism.
+> **Unofficial, non-commercial fork.** This project is a modified version of
+> [Fishoria](https://github.com/Sp1r1tual/fishoria) and is **not affiliated with
+> Atmosphoria Software or the official Fishoria project**. It is distributed under
+> the original [LICENCE](./LICENCE), which is kept unchanged.
 
-Feel the adrenaline rush of fighting a trophy catch, carefully select your tackle, and adapt to changing weather conditions. Fishoria is designed to deliver a genuine fishing experience directly in your browser.
+## What is different in this fork
+
+**Fish do not bite.** At the start of every game (each time you enter a lake) the
+game rolls once:
+
+- in **99.99%** of games fish never nibble, follow a lure or bite – nothing happens, ever;
+- in **0.01%** of games (1 in 10 000) the lake is "lucky" and the normal bite logic runs.
+
+The chance lives in `BITE_LOTTERY.luckyGameChance`
+([detection.config.ts](./client/src/common/configs/game/detection.config.ts)),
+the roll in [BiteLottery.ts](./client/src/game/domain/mechanics/BiteLottery.ts),
+and the gate in `LakeScene.updateWaitingPhase`. Snags still happen – a branch is not a bite.
+
+Everything else (gear, weather, shop, quests) works as in the original.
+
+---
+
+**No Bite Lake** is not just another browser game. It is a highly interactive, state-of-the-art web-based fishing simulator, blending mesmerizing WebGL graphics with uncompromised gameplay realism.
+
+Feel the adrenaline rush of fighting a trophy catch, carefully select your tackle, and adapt to changing weather conditions. No Bite Lake is designed to deliver a genuine fishing experience directly in your browser.
 
 ---
 
 <p align="center">
-  <img src="https://ysmdydtvfgtffymgillf.supabase.co/storage/v1/object/sign/Game/marketing/fishoria_collage.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV8zYWEzNmIwMC1mZDM5LTRjNzYtOGY4NC1jOTk0NWE1OGJjYjYiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJHYW1lL21hcmtldGluZy9maXNob3JpYV9jb2xsYWdlLnBuZyIsImlhdCI6MTc3NzQ1Mzc4NSwiZXhwIjo0ODk5NTE3Nzg1fQ.CuE7diecGr4zCkOVmHzMv3Qd7z9QBcgG2Uola_5ptxU" alt="Fishoria" />
+  <img src="https://ysmdydtvfgtffymgillf.supabase.co/storage/v1/object/sign/Game/marketing/fishoria_collage.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV8zYWEzNmIwMC1mZDM5LTRjNzYtOGY4NC1jOTk0NWE1OGJjYjYiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJHYW1lL21hcmtldGluZy9maXNob3JpYV9jb2xsYWdlLnBuZyIsImlhdCI6MTc3NzQ1Mzc4NSwiZXhwIjo0ODk5NTE3Nzg1fQ.CuE7diecGr4zCkOVmHzMv3Qd7z9QBcgG2Uola_5ptxU" alt="No Bite Lake" />
 </p>
 
 ---
 
-## Why Will Fishoria Hook You From the First Minute?
+## Why Will No Bite Lake Hook You From the First Minute?
 
 **Living Ecosystem & Advanced Fish AI**
-Forget boring, predictable algorithms. The fish in Fishoria have unique behavior profiles-varying in aggression, curiosity, and mobility. They adapt to environmental shifts: seeking preferred depths, reacting to weather changes, and following strict time-of-day activity cycles. Outsmarting each species requires the right strategy and perfect timing.
+Forget boring, predictable algorithms. The fish in No Bite Lake have unique behavior profiles-varying in aggression, curiosity, and mobility. They adapt to environmental shifts: seeking preferred depths, reacting to weather changes, and following strict time-of-day activity cycles. Outsmarting each species requires the right strategy and perfect timing.
 
 **The Ultimate Reeling Thrill**
 This isn't just "click-to-catch". Our reeling mini-game calculates line tension physics, dynamic fish struggle forces, and the durability of every single piece of your tackle. Experience the depth of spinning where realistic retrieval techniques-jigging, stop-and-go, or steady pulling-directly dictate your success with predators. Pull too hard? Say goodbye to your favorite lure and the trophy.
@@ -96,8 +118,8 @@ We have polished every single detail: water droplets streaming down your screen,
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/your-repo/fishoria.git
-cd fishoria
+git clone https://github.com/restromingo/no-bite-lake.git
+cd no-bite-lake
 
 # Install root dependencies (Husky, lint-staged, concurrently)
 yarn install

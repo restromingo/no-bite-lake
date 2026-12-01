@@ -1,4 +1,4 @@
-# 🗄 Fishoria API: Database Architecture
+# 🗄 No Bite Lake API: Database Architecture
 
 The project uses **PostgreSQL** and **Prisma ORM**. The architecture is designed for high performance under a large volume of game transactions.
 

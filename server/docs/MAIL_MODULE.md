@@ -1,4 +1,4 @@
-# 📧 Fishoria API: Mail Module
+# 📧 No Bite Lake API: Mail Module
 
 The Mail module handles sending system messages to players via email (SMTP).
 
@@ -49,10 +49,10 @@ The email subject is selected dynamically based on the language:
 
 | Email Type     | English Subject                    | Ukrainian Subject               |
 | :------------- | :--------------------------------- | :------------------------------ |
-| Activation     | `Activate your account - Fishoria` | `Активація акаунту - Fishoria`  |
-| Password Reset | `Password Reset - Fishoria`        | `Відновлення паролю - Fishoria` |
-| Ban            | `Account Suspended - Fishoria`     | `Блокування акаунту - Fishoria` |
-| Unban          | `Account Unbanned - Fishoria`      | `Акаунт розблоковано - Fishoria` |
+| Activation     | `Activate your account - No Bite Lake` | `Активація акаунту - No Bite Lake`  |
+| Password Reset | `Password Reset - No Bite Lake`        | `Відновлення паролю - No Bite Lake` |
+| Ban            | `Account Suspended - No Bite Lake`     | `Блокування акаунту - No Bite Lake` |
+| Unban          | `Account Unbanned - No Bite Lake`      | `Акаунт розблоковано - No Bite Lake` |
 
 The language parameter is also passed through to the template function for body localization.
 

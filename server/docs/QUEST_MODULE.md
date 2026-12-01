@@ -1,4 +1,4 @@
-# 📜 Fishoria API: Quest Module
+# 📜 No Bite Lake API: Quest Module
 
 The Quest module manages the full lifecycle of quests: from progress tracking to reward distribution.
 

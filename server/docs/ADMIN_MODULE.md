@@ -1,4 +1,4 @@
-# 🛡 Fishoria API: Admin Module
+# 🛡 No Bite Lake API: Admin Module
 
 The Admin module provides the server-rendered Admin Dashboard and moderator tools (ban management + internal wiki rendering).
 

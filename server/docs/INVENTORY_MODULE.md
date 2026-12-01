@@ -1,4 +1,4 @@
-# 🎒 Fishoria API: Inventory Module
+# 🎒 No Bite Lake API: Inventory Module
 
 The Inventory module is responsible for managing player items, equipping gear, repairing it, consuming consumables, and deleting items.
 

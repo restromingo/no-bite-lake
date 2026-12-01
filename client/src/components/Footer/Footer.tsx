@@ -14,7 +14,8 @@ export function Footer() {
           <span className={styles.footer__version}>v0.6.0-beta</span>
           <span className={styles.footer__divider}>|</span>
           <span className={styles.footer__copyright}>
-            © {currentYear} Atmosphoria Software
+            © {currentYear} No Bite Lake · unofficial fork, not affiliated with
+            Atmosphoria Software or the official Fishoria project
           </span>
         </div>
 
@@ -28,13 +29,7 @@ export function Footer() {
             {t('footer.terms')}
           </Link>
           <a
-            href="mailto:support@fishoria.game"
-            className={styles.footer__link}
-          >
-            {t('footer.support')}
-          </a>
-          <a
-            href="https://github.com/Sp1r1tual/fishoria"
+            href="https://github.com/restromingo/no-bite-lake"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.footer__link}

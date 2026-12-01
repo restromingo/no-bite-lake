@@ -120,3 +120,17 @@ export const POPULATION = {
   /** Penalty factor for points deeper than preferred depth */
   highDepthPenalty: 0.8,
 } as const;
+
+/**
+ * ═══════════════════════════════════════════════════════════════════════════════
+ * NO-BITE MODE (No Bite Lake fork)
+ * ═══════════════════════════════════════════════════════════════════════════════
+ *
+ * Fish never bite. Once per game session (each time a lake scene is started)
+ * a single roll decides whether this is a "lucky" game; only in a lucky game
+ * does the normal bite logic run at all.
+ */
+export const BITE_LOTTERY = {
+  /** Share of games in which fish bite at all: 0.0001 = 0.01% (1 in 10 000) */
+  luckyGameChance: 0.0001,
+} as const;

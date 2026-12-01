@@ -1,4 +1,4 @@
-# 🎣 Fishoria API: Game Module
+# 🎣 No Bite Lake API: Game Module
 
 The Game module is the heart of the gameplay. It combines fish catching mechanics, gear degradation, experience gain, and quest progress into a single transactional flow.
 

@@ -1,7 +1,7 @@
 {
-  "name": "fishoria-online-server",
+  "name": "no-bite-lake-online-server",
   "version": "0.2.0",
-  "author": "Atmosphoria Software",
+  "author": "No Bite Lake contributors",
   "private": true,
   "scripts": {
     "build": "yarn install && yarn prisma generate && tsc -b && nest build",

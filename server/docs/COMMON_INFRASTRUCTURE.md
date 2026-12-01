@@ -1,4 +1,4 @@
-# 🛠 Fishoria API: Common & Infrastructure
+# 🛠 No Bite Lake API: Common & Infrastructure
 
 The `common` section contains infrastructure solutions and utilities shared across all other modules in the system.
 

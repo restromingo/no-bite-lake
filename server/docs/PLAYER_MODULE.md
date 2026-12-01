@@ -1,4 +1,4 @@
-# 👤 Fishoria API: Player Module
+# 👤 No Bite Lake API: Player Module
 
 The Player module is responsible for managing the player's profile, progress (XP, level-up), language preferences, and preparing data for display.
 
